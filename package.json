@@ -1,0 +1,16 @@
+{
+  "name": "@sloptrap/sdk",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "SlopTrap signed rule runtime and settings panel for JavaScript apps",
+  "homepage": "https://sloptrap.github.io/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FableStream/sloptrap-sdk-javascript.git"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "exports": {".": "./src/index.js", "./ui": "./src/ui.js"},
+  "files": ["src", "LICENSE", "README.md"],
+  "scripts": {"test": "node --test test/*.test.mjs"},
+  "engines": {"node": ">=22"}
+}
